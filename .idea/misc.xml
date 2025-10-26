@@ -8,6 +8,7 @@
         <option value="$PROJECT_DIR$/microservice-gateway/pom.xml" />
         <option value="$PROJECT_DIR$/microservice-eureka/pom.xml" />
         <option value="$PROJECT_DIR$/microservice-config/pom.xml" />
+        <option value="$PROJECT_DIR$/microservice-estudiantes/pom.xml" />
       </list>
     </option>
   </component>
