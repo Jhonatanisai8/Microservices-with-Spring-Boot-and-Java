@@ -3,6 +3,8 @@ server:
 spring:
   application:
     name: msvc-estudiantes
+  config:
+      import: optional:configserver:http://localhost:8888
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
     url: jdbc:mysql://localhost:3306/msvc_estudiantes_db
@@ -22,4 +24,4 @@ eureka:
     hostname: localhost
   client:
     server-url:
-      defaultZone: http://localhost:8761/eureka/
+      defaultZone: http://localhost:8761/eureka
